@@ -21,5 +21,6 @@ plugins:
     - assets:
         - modules/servers/upCloudVps/lib/upCloudVps.php
       message: "chore: release ${nextRelease.version} [skip ci]"
-  - "@semantic-release/github"
+  - - "@semantic-release/github"
+    - successCommentCondition: "<% return issue.user.type !== 'Bot'; %>"
   - "@hexonet/semantic-release-whmcs"
